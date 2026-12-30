@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voxfolio</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-mode="day">
+  <div id="scene-wrap" aria-hidden="true">
+    <div id="scene"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#hero" id="brand">Voxfolio</a>
+    <nav class="top-links" id="top-links" aria-label="Primary links"></nav>
+  </header>
+
+  <main id="chapters">
+    <!-- 01 HERO -->
+    <section class="chapter chapter-hero" id="hero" data-chapter="0" data-label="HERO">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-role"></p>
+        <h2 id="hero-headline">Loading portfolio</h2>
+        <p class="lead" id="hero-name"></p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 ABOUT -->
+    <section class="chapter chapter-about" id="about" data-chapter="1" data-label="ABOUT">
+      <div class="panel panel-right">
+        <p class="eyebrow">{ ABOUT }</p>
+        <h2 id="about-title">About</h2>
+        <p id="about-bio"></p>
+        <div class="stats-grid" id="stats"></div>
+        <div class="skills-block">
+          <p class="eyebrow">SKILLS</p>
+          <ul class="chip-list" id="skills"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 CRAFT -->
+    <section class="chapter chapter-craft" id="craft" data-chapter="2" data-label="CRAFT">
+      <div class="bg-watermark" id="craft-watermark" aria-hidden="true">Three crafts, one workflow</div>
+      <div class="panel panel-right">
+        <p class="eyebrow">{ CRAFT }</p>
+        <h2 id="craft-title">Disciplines</h2>
+        <div class="accordion" id="craft-list"></div>
+      </div>
+    </section>
+
+    <!-- 04 AI -->
+    <section class="chapter chapter-ai" id="ai" data-chapter="3" data-label="AI">
+      <div class="bg-watermark" id="ai-watermark" aria-hidden="true">Fourth craft: prompting</div>
+      <div class="panel panel-right">
+        <p class="eyebrow">{ AI WORKFLOW }</p>
+        <h2 id="ai-title">AI-assisted craft</h2>
+        <ol class="step-list" id="ai-list"></ol>
+      </div>
+    </section>
+
+    <!-- 05 WORK -->
+    <section class="chapter chapter-work" id="work" data-chapter="4" data-label="WORK">
+      <div class="bg-number" id="work-bg-number" aria-hidden="true">01</div>
+      <div class="panel panel-right work-panel">
+        <div class="work-header">
+          <div>
+            <p class="eyebrow">{ SELECTED WORK }</p>
+            <h2 id="work-counter">01 / 01</h2>
+          </div>
+          <div class="work-nav">
+            <button type="button" class="icon-btn" id="work-prev" aria-label="Previous project">←</button>
+            <button type="button" class="icon-btn" id="work-next" aria-label="Next project">→</button>
+          </div>
+        </div>
+        <div class="work-pager" id="work-pager" aria-label="Select project"></div>
+        <ul class="project-list" id="projects"></ul>
+      </div>
+    </section>
+
+    <!-- 06 PATH -->
+    <section class="chapter chapter-path" id="path" data-chapter="5" data-label="PATH">
+      <div class="panel panel-right">
+        <p class="eyebrow">{ PATH }</p>
+        <h2>Experience &amp; milestones</h2>
+        <ol class="timeline" id="experience"></ol>
+      </div>
+    </section>
+
+    <!-- 07 CONTACT -->
+    <section class="chapter chapter-contact" id="contact" data-chapter="6" data-label="CONTACT">
+      <div class="panel panel-left contact-panel">
+        <p class="eyebrow">{ LET'S BUILD SOMETHING }</p>
+        <h2 class="say-hi">Say hi.</h2>
+        <p id="contact-text">Have a project in mind or want to collaborate? Reach out through any of the links below.</p>
+        <nav class="contact-links" id="links" aria-label="Profile links"></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="hud" aria-label="Scene navigation">
+    <div class="hud-chapter">
+      <span class="hud-index" id="hud-index">01</span>
+      <span class="hud-label" id="hud-label">HERO</span>
+    </div>
+
+    <div class="hud-progress" id="hud-progress">
+      <div class="hud-track">
+        <div class="hud-fill" id="hud-fill"></div>
+      </div>
+      <div class="hud-markers" id="hud-markers"></div>
+    </div>
+
+    <div class="hud-modes" role="group" aria-label="Lighting mode">
+      <button type="button" class="mode-btn " data-mode="day">DAY</button>
+      <button type="button" class="mode-btn is-active" data-mode="dusk">DUSK</button>
+      <button type="button" class="mode-btn" data-mode="night">NIGHT</button>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

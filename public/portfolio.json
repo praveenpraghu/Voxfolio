@@ -1,0 +1,129 @@
+{
+  "name": "Praveen PR",
+  "role": "Frontend Developer | React.js | Flutter | React Native",
+  "headline": "Building scalable web and mobile experiences.",
+  "bio": "Passionate Frontend Developer with 5+ years of experience building modern, responsive, and user-friendly web and mobile applications. Currently at ___, specializing in React.js, JavaScript, TypeScript, Flutter, and React Native — applying Spec-Driven Development (SDD) and OpenSpec AI workflows, while expanding into Node.js and NestJS toward Full Stack development.",
+  "stats": [
+    { "value": "5+", "label": "Years experience" },
+    { "value": "____", "label": "Currently working at" },
+    { "value": "Web + Mobile", "label": "Cross-platform focus" },
+    { "value": "Full Stack", "label": "Growing w/ Node & NestJS" }
+  ],
+  "craftTitle": "Web & mobile, built to scale",
+  "crafts": [
+    {
+      "title": "Frontend Web Development",
+      "description": "Responsive, accessible, and maintainable web applications built with modern component architectures and clean styling systems.",
+      "tags": ["REACT.JS", "TYPESCRIPT", "JAVASCRIPT", "ANGULAR", "TAILWIND CSS"]
+    },
+    {
+      "title": "Cross-Platform Mobile Apps",
+      "description": "Smooth, user-friendly mobile experiences targeting iOS and Android from shared codebases with native performance.",
+      "tags": ["FLUTTER", "DART", "REACT NATIVE"]
+    },
+    {
+      "title": "State, APIs & Architecture",
+      "description": "Scalable frontend architecture, predictable state management, and reliable REST & GraphQL integrations.",
+      "tags": ["REDUX", "BLOC", "REACT QUERY", "GRAPHQL", "APOLLO", "REST APIS"]
+    }
+  ],
+  "aiTitle": "Spec-Driven & OpenSpec AI",
+  "aiSteps": [
+    {
+      "title": "Spec-Driven Development (SDD)",
+      "description": "Define clear, structured specifications and acceptance criteria before writing code so features stay aligned and maintainable."
+    },
+    {
+      "title": "OpenSpec AI Workflows",
+      "description": "Use OpenSpec to organize proposals, specs, and incremental changes for predictable, auditable AI-assisted delivery."
+    },
+    {
+      "title": "Architecture & State",
+      "description": "Modular frontend and mobile structures with Redux, BLoC, and React Query."
+    },
+    {
+      "title": "API Integration",
+      "description": "Reliable data layers using REST APIs, GraphQL, and Apollo Client."
+    },
+    {
+      "title": "Styling & Tooling",
+      "description": "Responsive interfaces with Tailwind CSS and Figma, shipped via Git, GitLab, and pnpm."
+    },
+    {
+      "title": "Next Up: Backend",
+      "description": "Actively expanding into Node.js and NestJS to grow into a Full Stack Developer."
+    }
+  ],
+  "skills": [
+    "React.js",
+    "JavaScript",
+    "TypeScript",
+    "Angular",
+    "Flutter",
+    "Dart",
+    "React Native",
+    "Redux",
+    "BLoC",
+    "React Query",
+    "REST APIs",
+    "GraphQL",
+    "Apollo",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Spec-Driven Development (SDD)",
+    "OpenSpec",
+    "AI-Assisted Development",
+    "Git",
+    "GitLab",
+    "pnpm",
+    "Figma",
+    "Node.js",
+    "NestJS"
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/your-username" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/your-username" },
+    { "label": "Email", "url": "mailto:you@example.com" }
+  ],
+  "projects": [
+    {
+      "title": "Project One (Web App)",
+      "category": "REACT · TYPESCRIPT",
+      "description": "Replace with a featured web application built with React.js, Tailwind CSS, and REST/GraphQL APIs.",
+      "url": "https://github.com/your-username",
+      "image": "",
+      "color": "#7c3aed"
+    },
+    {
+      "title": "Project Two (Mobile App)",
+      "category": "FLUTTER · BLOC",
+      "description": "Replace with a cross-platform mobile application built with Flutter, Dart, and BLoC state management.",
+      "url": "https://github.com/your-username",
+      "image": "",
+      "color": "#38bdf8"
+    },
+    {
+      "title": "Project Three (Cross-Platform)",
+      "category": "REACT NATIVE · REDUX",
+      "description": "Replace with a React Native mobile experience featuring Redux state management and clean UI.",
+      "url": "https://github.com/your-username",
+      "image": "",
+      "color": "#3fbf7f"
+    }
+  ],
+  "experience": [
+    {
+      "period": "CURRENT",
+      "role": "Frontend Developer",
+      "company": "______",
+      "summary": "Developing scalable web and cross-platform mobile solutions with React.js, TypeScript, Flutter, and React Native."
+    },
+    {
+      "period": "PREVIOUS",
+      "role": "Frontend & Mobile Developer",
+      "company": "Add company name",
+      "summary": "5+ years building responsive web and mobile applications across domains, state management, and API integrations."
+    }
+  ]
+}

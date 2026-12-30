@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voxfolio Editor</title>
+  <link rel="stylesheet" href="/src/editor.css">
+</head>
+<body>
+  <header class="editor-bar">
+    <div class="bar-left">
+      <a class="bar-brand" href="./index.html">Voxfolio</a>
+      <span class="bar-badge">CONFIG EDITOR</span>
+      <span class="status" id="status" role="status" aria-live="polite">Loaded</span>
+    </div>
+    <div class="bar-actions">
+      <label class="btn btn-ghost file-btn">
+        Import JSON
+        <input type="file" id="import-file" accept=".json,application/json" hidden>
+      </label>
+      <button type="button" class="btn btn-ghost" id="btn-reset">Reset</button>
+      <button type="button" class="btn btn-ghost" id="btn-copy">Copy JSON</button>
+      <button type="button" class="btn btn-primary" id="btn-download">Download portfolio.json</button>
+    </div>
+  </header>
+
+  <main class="editor-layout">
+    <form class="form-pane" id="editor-form" autocomplete="off">
+      <p class="hint">
+        Changes auto-save as a browser draft and update the live 3D preview. When you're happy, download
+        <code>portfolio.json</code> and replace <code>public/portfolio.json</code> in your repo.
+      </p>
+
+      <section class="card">
+        <h2>Profile</h2>
+        <div class="grid-2">
+          <label class="field">
+            <span>Name *</span>
+            <input type="text" id="f-name" placeholder="Alex Rivera" required>
+          </label>
+          <label class="field">
+            <span>Role</span>
+            <input type="text" id="f-role" placeholder="Full-stack developer">
+          </label>
+        </div>
+        <label class="field">
+          <span>Hero headline</span>
+          <input type="text" id="f-headline" placeholder="I build the whole thing.">
+        </label>
+        <label class="field">
+          <span>Bio</span>
+          <textarea id="f-bio" rows="3" placeholder="Short intro about what you build."></textarea>
+        </label>
+        <label class="field">
+          <span>Skills (comma-separated)</span>
+          <input type="text" id="f-skills" placeholder="JavaScript, Three.js, React, Python">
+        </label>
+        <div class="chip-preview" id="skills-preview"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>Stats</h2>
+          <button type="button" class="btn btn-sm" id="add-stat">+ Add stat</button>
+        </div>
+        <div class="item-list" id="stats-list"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>Links</h2>
+          <button type="button" class="btn btn-sm" id="add-link">+ Add link</button>
+        </div>
+        <div class="item-list" id="links-list"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <button type="button" class="btn btn-sm" id="add-project">+ Add project</button>
+        </div>
+        <div class="item-list" id="projects-list"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <h2>Experience &amp; Milestones</h2>
+          <button type="button" class="btn btn-sm" id="add-exp">+ Add milestone</button>
+        </div>
+        <div class="item-list" id="exp-list"></div>
+      </section>
+    </form>
+
+    <aside class="preview-pane">
+      <div class="preview-bar">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab is-active" data-tab="live" role="tab">Live 3D Preview</button>
+          <button type="button" class="tab" data-tab="json" role="tab">JSON Output</button>
+        </div>
+        <div class="preview-controls">
+          <label class="auto-toggle">
+            <input type="checkbox" id="auto-refresh" checked>
+            Auto-refresh
+          </label>
+          <button type="button" class="btn btn-sm" id="btn-refresh">Refresh</button>
+        </div>
+      </div>
+
+      <div class="preview-body">
+        <iframe id="preview-frame" title="Live 3D portfolio preview" src="./index.html?preview=1"></iframe>
+        <pre id="json-output" hidden></pre>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="/src/editor.js"></script>
+</body>
+</html>

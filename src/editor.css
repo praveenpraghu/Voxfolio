@@ -1,0 +1,347 @@
+:root {
+  color-scheme: light dark;
+  --purple: #7c3aed;
+  --lime: #a3e635;
+  --danger: #ef4444;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --border: #dfe3ef;
+  --ink: #141726;
+  --muted: #5a637a;
+  --input-bg: #f8f9fd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1324;
+    --card: #181e36;
+    --border: #2a3357;
+    --ink: #eef2ff;
+    --muted: #9aa6cf;
+    --input-bg: #11162a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 0.95rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.editor-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.bar-left,
+.bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.bar-brand {
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.bar-badge {
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.14);
+  color: var(--purple);
+  font: 700 0.7rem/1.2 ui-monospace, monospace;
+}
+
+.status {
+  font: 600 0.78rem/1 ui-monospace, monospace;
+  color: var(--muted);
+  margin-left: 0.35rem;
+}
+
+.editor-layout {
+  display: grid;
+  grid-template-columns: minmax(22rem, 1fr) minmax(24rem, 1.1fr);
+  min-height: calc(100vh - 58px);
+}
+
+.form-pane {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;
+  max-height: calc(100vh - 58px);
+}
+
+.hint {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  background: rgba(124, 58, 237, 0.08);
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+
+.hint code {
+  font: 600 0.82rem ui-monospace, monospace;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+input[type="text"],
+input[type="url"],
+textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--ink);
+  font: 0.9rem/1.4 system-ui, -apple-system, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--purple);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+input[type="color"] {
+  width: 100%;
+  height: 2.3rem;
+  padding: 0.15rem;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  cursor: pointer;
+}
+
+.chip-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.12);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.item-box {
+  padding: 0.8rem;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.item-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font: 700 0.74rem/1 ui-monospace, monospace;
+  color: var(--muted);
+}
+
+.item-actions {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  font-size: 0.83rem;
+  cursor: pointer;
+  background: var(--card);
+  color: var(--ink);
+}
+
+.btn-primary {
+  background: var(--purple);
+  color: #fff;
+}
+
+.btn-ghost {
+  border-color: var(--border);
+  background: transparent;
+}
+
+.btn-sm {
+  padding: 0.32rem 0.68rem;
+  font-size: 0.78rem;
+  border-color: var(--border);
+}
+
+.btn-danger {
+  color: var(--danger);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.file-btn {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Preview pane */
+.preview-pane {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--border);
+  background: var(--card);
+  height: calc(100vh - 58px);
+}
+
+.preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs,
+.preview-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tab {
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.tab.is-active {
+  background: rgba(124, 58, 237, 0.14);
+  color: var(--purple);
+}
+
+.auto-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.preview-body {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+
+#preview-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+#json-output {
+  margin: 0;
+  padding: 1rem;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: #0f1324;
+  color: #e2e8f0;
+  font: 0.83rem/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@media (max-width: 960px) {
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+  .form-pane {
+    max-height: none;
+  }
+  .preview-pane {
+    height: 70vh;
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
